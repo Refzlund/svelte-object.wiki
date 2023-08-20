@@ -1,4 +1,4 @@
-<a src='https://github.com/Refzlund/svelte-object/wiki'><img src='https://api.iconify.design/fluent-emoji-flat/house.svg'>  Home</a>
+<a href='https://github.com/Refzlund/svelte-object/wiki'><img src='https://api.iconify.design/fluent-emoji-flat/house.svg' />  Home</a>
 
 **Components**  
     [Object.svelte](https://github.com/Refzlund/svelte-object/wiki/Object.svelte)  
