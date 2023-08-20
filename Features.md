@@ -1,0 +1,1 @@
+A list of features for `svelte-object`
