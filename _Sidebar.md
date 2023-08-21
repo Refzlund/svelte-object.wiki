@@ -1,13 +1,13 @@
 <br>
 
-<a href='https://github.com/Refzlund/svelte-object/wiki'>
+<a align='left' href='https://github.com/Refzlund/svelte-object/wiki'>
 <img align='left' width=24 src='https://api.iconify.design/fluent-emoji-flat/house.svg' />
 Home
 </a>
 
 <br>
 
-<a href='https://github.com/Refzlund/svelte-object/wiki/Features'>
+<a align='left' href='https://github.com/Refzlund/svelte-object/wiki/Features'>
 <img align='left' width=24 src='https://api.iconify.design/fluent-emoji-flat/glowing-star.svg' />
 Features
 </a>
