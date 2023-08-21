@@ -6,6 +6,7 @@
 <br>
 <br>
 <a href='https://github.com/Refzlund/svelte-object/wiki/Features'><img src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />  Basic Usage</a>
+<br>
 <a href='https://github.com/Refzlund/svelte-object/wiki/Features'><img src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />  Component Usage</a>
 
 **Components**  
