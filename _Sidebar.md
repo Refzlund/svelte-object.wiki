@@ -23,7 +23,7 @@
 <img width=16 src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />    Component Usage
 </a>  
 
-<h2></h2>
+<h3></h3>
   
 **Components**  
     [Object.svelte](https://github.com/Refzlund/svelte-object/wiki/Object.svelte)  
