@@ -17,4 +17,5 @@
 **Concepts**  
     [valueStore](https://github.com/Refzlund/svelte-object/wiki/valueStore)  
     [bind](https://github.com/Refzlund/svelte-object/wiki/bind)  
-
+  
+  
