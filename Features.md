@@ -2,8 +2,7 @@
 
 
 <h3>
-    <img width=34 src='https://api.iconify.design/fluent-emoji-flat/glowing-star.svg' />
-    <br>
+    <img align='left' width=31 src='https://api.iconify.design/fluent-emoji-flat/glowing-star.svg' />
     Features
 </h3>
 
