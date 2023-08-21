@@ -19,7 +19,7 @@
 
 <br>
 
-<a href='https://github.com/Refzlund/svelte-object/wiki/Features'>
+<a href='https://github.com/Refzlund/svelte-object/wiki/Component-Usage'>
 <img width=16 src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />    Component Usage
 </a>  
 
