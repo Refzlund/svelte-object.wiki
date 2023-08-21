@@ -21,7 +21,7 @@
 <br><a href=''><b>         3.d  </b></a> Cascading validation — validating a parent Object/Array will validate all stores within
 <br><a href=''><b>         3.e  </b></a> Cascading attributes — for grouped attribute values
 
-
+<a href=''><b>   4.  </b></a> `use:bind` and component `bind`:  Bind stores seamlessly
 
 
 <!-- Footer -->
