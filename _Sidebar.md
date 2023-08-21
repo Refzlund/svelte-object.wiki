@@ -1,30 +1,26 @@
 <br>
 
-<a align='left' href='https://github.com/Refzlund/svelte-object/wiki'>
-<img align='left' width=24 src='https://api.iconify.design/fluent-emoji-flat/house.svg' />
-Home
+<a href='https://github.com/Refzlund/svelte-object/wiki'>
+<img width=24 src='https://api.iconify.design/fluent-emoji-flat/house.svg' />  Home
 </a>
 
 <br>
 
 <a align='left' href='https://github.com/Refzlund/svelte-object/wiki/Features'>
-<img align='left' width=24 src='https://api.iconify.design/fluent-emoji-flat/glowing-star.svg' />
-Features
+<img width=24 src='https://api.iconify.design/fluent-emoji-flat/glowing-star.svg' />  Features
 </a>
 
 <br>
 <br>
 
 <a href='https://github.com/Refzlund/svelte-object/wiki/Features'>
-<img align='left' width=24 src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />
-Basic Usage
+<img width=24 src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />  Basic Usage
 </a>
 
 <br>
 
 <a href='https://github.com/Refzlund/svelte-object/wiki/Features'>
-<img align='left' width=24 src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />
-Component Usage
+<img width=24 src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />  Component Usage
 </a>
 
 <br/>
