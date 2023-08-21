@@ -22,7 +22,8 @@
 <a href='https://github.com/Refzlund/svelte-object/wiki/Features'>
 <img width=16 src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />  Component Usage
 </a>  
-  
+
+<h2></h2>
   
 **Components**  
     [Object.svelte](https://github.com/Refzlund/svelte-object/wiki/Object.svelte)  
