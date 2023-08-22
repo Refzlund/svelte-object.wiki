@@ -9,8 +9,6 @@ HTML tags such as `input` does not have a store associated — where as, when wr
 
 For input-fields, we therefore provide `use:bind`
 
-> Note: The `use:bind='property'` and `bind='property'` is an [upcoming feature](https://github.com/Refzlund/svelte-object/issues/4)
-
 ```html
 <script lang='ts'>
     import { Object, bind } from 'svelte-object'
