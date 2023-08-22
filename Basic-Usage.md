@@ -17,7 +17,7 @@ For input-fields, we therefore provide `use:bind`
 </script>
 
 <Object let:store>
-    <input use:bind='property' />
+    <input use:store={'property'} />
     <!--- OR --->
     <input use:bind={[store, s => s.property]} />
 </Object>
@@ -28,8 +28,6 @@ And for **your component** we provide a name or bind
 ```html
 <Object let:store>
     <Input name='property' />
-    <!--- OR --->
-    <Input bind='property' />
     <!--- OR --->
     <Input bind={[store, s => s.property]} />
 </Object>
