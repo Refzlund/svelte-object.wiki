@@ -1,7 +1,8 @@
 <br>
 
-## 👉 Basic Usage
-
+<h2>👉 Basic Usage
+<br><sup><sub>           <a href='https://svelte.dev/repl/a750718bed5a4a0eac9085b90b1adc3e?version=4.2.0'>Svelte REPL</a></sub></sup>
+</h2>
 At its most basic, `svelte-object` bind stores together, to create a unified reactive system.<br>
 This is what allows us to have a nested Object/Array.
 
@@ -24,7 +25,7 @@ For input-fields, we therefore provide `use:bind`
 And for **your component** we provide a name or bind
 
 ```html
-<Object let:store>
+<Object>
     <Input name='property' />
     <!--- OR --->
     <Input bind={[store, s => s.property]} />
@@ -34,8 +35,22 @@ And for **your component** we provide a name or bind
 <br>
 <br>
 
-### Nesting
+### Nesting & Arrays
 
+Like an object, nest things as needed
+
+```html
+<Object>
+    <Array name='someArray' let:value>
+        {#each value as item, k}
+            <Object let:store name={k}>
+                <input use:store={'name'} />
+                <input use:store={'age'} type='number' />
+            </Object>
+        {/each}
+    </Array>
+</Object>
+```
 
 
 
