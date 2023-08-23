@@ -1,26 +1,26 @@
 <br>
 
 <a href='https://github.com/Refzlund/svelte-object/wiki'>
-<img width=16 src='https://api.iconify.design/fluent-emoji-flat/house.svg' />    Home
+🏠    Home
 </a>
 
 <br>
 
 <a href='https://github.com/Refzlund/svelte-object/wiki/Features'>
-<img width=16 src='https://api.iconify.design/fluent-emoji-flat/glowing-star.svg' />    Features
+🌟    Features
 </a>
 
 <br>
 <br>
 
 <a href='https://github.com/Refzlund/svelte-object/wiki/Basic-Usage'>
-<img width=16 src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />    Basic Usage
+👉    Basic Usage
 </a>
 
 <br>
 
 <a href='https://github.com/Refzlund/svelte-object/wiki/Component-Usage'>
-<img width=16 src='https://api.iconify.design/fluent-emoji-flat/backhand-index-pointing-right.svg' />    Component Usage
+👉    Component Usage
 </a>  
 
 <h3></h3>
