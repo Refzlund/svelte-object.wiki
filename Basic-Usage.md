@@ -1,7 +1,7 @@
 <br>
 
 <h2>👉 Basic Usage
-<br><sup><sub>           <a href='https://svelte.dev/repl/a750718bed5a4a0eac9085b90b1adc3e?version=4.2.0'>Svelte REPL</a></sub></sup>
+<br><sup><sub>           <a href='https://svelte.dev/repl/a750718bed5a4a0eac9085b90b1adc3e?version=4.2.0' target="_blank" rel="noopener noreferrer">Svelte REPL</a></sub></sup>
 </h2>
 At its most basic, `svelte-object` bind stores together, to create a unified reactive system.<br>
 This is what allows us to have a nested Object/Array.
