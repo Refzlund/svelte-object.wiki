@@ -33,7 +33,6 @@ And for **your component** we provide a name or bind
 ```
 
 <br>
-<br>
 
 ### Nesting & Arrays
 
