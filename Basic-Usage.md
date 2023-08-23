@@ -47,7 +47,9 @@ Like an object, nest things as needed
                 <input use:store={'name'} />
                 <input use:store={'age'} type='number' />
             </Object>
+            <button on:click={() => value.removeByIndex(k)}> Remove {item.name} </button>
         {/each}
+        <button on:click={() => value.push({})}> Add item </button>
     </Array>
 </Object>
 ```
