@@ -82,10 +82,6 @@ For instance, if our store can only be a number — we can format it using `stor
 	
 	export let min: number | undefined = undefined
 
-	const elements = {
-		input: undefined as HTMLInputElement | undefined
-	}
-
 	store.prechange = (v) => {
 		if(v === undefined)
 			return
