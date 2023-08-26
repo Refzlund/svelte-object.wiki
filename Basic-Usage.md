@@ -59,7 +59,47 @@ Like an object, nest things as needed
 </Object>
 ```
 
+<br>
 
+### Supported Bind Elements
+
+> **Note**  
+> When writing your own component, you'll be using a store (e.g. `valueStore`),
+> and here you bind any given value to your store using `$store`
+
+- div
+  ```html
+  <div use:store={'contentEditable'}> Default content </div>
+  ```
+- input
+  ```html
+  <input use:store={'name'}>  
+  ```
+  - type='checkbox'
+    ```html
+    isAGiraffe: boolean
+    <input type='checkbox' use:store={'isAGiraffe'} />
+
+    isCool: ("pineapple" | "extra cheese" | "giraffe")[]
+    <input type='checkbox' use:store={'toppings'} value='pineapple' /> 
+    <input type='checkbox' use:store={'toppings'} value='extra cheese' />
+    <input type='checkbox' use:store={'toppings'} value='giraffe' />
+    ```
+  - type='radio'
+    ```html
+    shibasAreCool: "yes" | "YES" | "omg, YES!"
+    <input type='checkbox' use:store={'shibasAreCool'} value='yes' /> 
+    <input type='checkbox' use:store={'shibasAreCool'} value='YES' />
+    <input type='checkbox' use:store={'shibasAreCool'} value='omg, YES!' />
+    ```
+- textarea
+  ```html
+  <textarea use:store={'description'}>
+  ```
+- select
+  ```html
+  <select use:store={'flavour'}>
+  ```
 
 
 <!-- Footer -->
