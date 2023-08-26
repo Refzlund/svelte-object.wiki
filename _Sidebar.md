@@ -1,18 +1,5 @@
 <br>
 
-<a href='https://github.com/Refzlund/svelte-object/wiki'>
-🏠    Home
-</a>
-
-<br>
-
-<a href='https://github.com/Refzlund/svelte-object/wiki/Features'>
-🌟    Features
-</a>
-
-<br>
-<br>
-
 <a href='https://github.com/Refzlund/svelte-object/wiki/Basic-Usage'>
 👉    Basic Usage
 </a>
@@ -20,7 +7,7 @@
 <br>
 
 <a href='https://github.com/Refzlund/svelte-object/wiki/Component-Usage'>
-👉    Component Usage
+⭐    Component Usage
 </a>  
 
 <h3></h3>
