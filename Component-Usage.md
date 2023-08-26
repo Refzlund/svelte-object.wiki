@@ -71,8 +71,8 @@ For instance, if our store can only be a number — we can format it using `stor
 	import { valueStore, Value, type ValueProps } from 'svelte-object'
 
 	type T = number | undefined
-	type B = $$Generic
-	interface $$Props extends ValueProps<T, B> {
+	type Bind = $$Generic
+	interface $$Props extends ValueProps<T, Bind> {
 		value?: T
 		min?: number | undefined
 	}
