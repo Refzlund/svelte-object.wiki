@@ -80,7 +80,7 @@ Like an object, nest things as needed
     isAGiraffe: boolean
     <input type='checkbox' use:store={'isAGiraffe'} />
 
-    isCool: ("pineapple" | "extra cheese" | "giraffe")[]
+    toppings: ("pineapple" | "extra cheese" | "giraffe")[]
     <input type='checkbox' use:store={'toppings'} value='pineapple' /> 
     <input type='checkbox' use:store={'toppings'} value='extra cheese' />
     <input type='checkbox' use:store={'toppings'} value='giraffe' />
