@@ -32,7 +32,7 @@ Your component is pretty simple!
 
 <br>
 
-### Typing `$$restProps` 
+#### Typing `$$restProps` 
 
 ... However, `$$restProps` needs to be typed. We do this by using the type `ValueProps`
 
@@ -66,31 +66,39 @@ We can force the behaviour of our `valueStore`, by running a function.
 
 For instance, if our store can only be a number — we can format it using `store.prechange`:
 
-```ts
-type T = number | undefined
-type Bind = $$Generic
-interface $$Props extends ValueProps<T, Bind> {
-	value?: T
-	min?: number | undefined
-}
+```html
+<script lang='ts'>
+	import { valueStore, Value, type ValueProps } from 'svelte-object'
 
-export let value: T = undefined
-export const store = valueStore<T>(value)
+	type T = number | undefined
+	type B = $$Generic
+	interface $$Props extends ValueProps<T, B> {
+		value?: T
+		min?: number | undefined
+	}
 
-export let min: number | undefined = undefined
-
-store.prechange = (v) => {
-	if(v === undefined)
-		return v
+	export let value: T = undefined
+	export const store = valueStore<T>(value)
 	
-	if(min !== undefined && v < min)
-		v = min
+	export let min: number | undefined = undefined
 
-	return v
-}
+	const elements = {
+		input: undefined as HTMLInputElement | undefined
+	}
 
-// If `min` changes, we update the store — which will run the prechange logic
-$: store.update(), min
+	store.prechange = (v) => {
+		if(!v) return
+		if(min && v < min)
+			v = min
+
+		if(elements.input)
+			elements.input.value = v.toString()
+		return v
+	}
+
+	// If `min` changes, we update the store — which will run the prechange logic
+	$: store.update(), min
+</script>
 ```
 
 
