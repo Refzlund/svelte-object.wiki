@@ -87,12 +87,11 @@ For instance, if our store can only be a number — we can format it using `stor
 	}
 
 	store.prechange = (v) => {
-		if(!v) return
-		if(min && v < min)
+		if(v === undefined)
+			return
+		if(min !== undefined && v < min)
 			v = min
 
-		if(elements.input)
-			elements.input.value = v.toString()
 		return v
 	}
 
