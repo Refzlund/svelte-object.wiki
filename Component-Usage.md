@@ -60,42 +60,24 @@ Your component is pretty simple!
 
 <br>
 
-### Pre-change
+### Validating, formatting etc.
 
-We can force the behaviour of our `valueStore`, by running a function.
+[`valueStore`](https://github.com/Refzlund/svelte-object/wiki/valueStore) handles theese goodies:
 
-For instance, if our store can only be a number — we can format it using `store.prechange`:
+    [`store.prechange((v) => {...})`](https://github.com/Refzlund/svelte-object/wiki/valueStore#valueprechange--formatting-the-store-value-on-change) for formatting<br>
+    [`store.onValidate((opts) => {...})`]() for validation
 
-```html
-<script lang='ts'>
-	import { valueStore, Value, type ValueProps } from 'svelte-object'
+To show the error/warning, you can access a Writable at
+```ts
+    const error = store.error
+    const warning = store.warning
 
-	type T = number | undefined
-	type Bind = $$Generic
-	interface $$Props extends ValueProps<T, Bind> {
-		value?: T
-		min?: number | undefined
-	}
+    ...
 
-	export let value: T = undefined
-	export const store = valueStore<T>(value)
-	
-	export let min: number | undefined = undefined
-
-	store.prechange = (v) => {
-		if(v === undefined)
-			return
-		if(min !== undefined && v < min)
-			v = min
-
-		return v
-	}
-
-	// If `min` changes, we update the store — which will run the prechange logic
-	$: store.update(), min
-</script>
+{#if $error || $warning}
+    ...
 ```
-
+<sup><a href='https://github.com/Refzlund/svelte-object/wiki/Value.svelte'> Or get it from <code>&lt;Value let:error /&gt;</code> </a></sup>
 
 <!-- Footer -->
 
