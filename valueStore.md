@@ -14,9 +14,10 @@ const store = valueStore(initialValue)
 ```
 
 It's a writable store that
-<br><a href=''><b>    1.  </b></a> can have validation
-<br><a href=''><b>    2.  </b></a> be bidirectionally bound to nearest `Object` / `Array` parent
-<br><a href=''><b>    3.  </b></a> can be formatted when value changed
+
+<br><a href='https://github.com/Refzlund/svelte-object/wiki/valueStore#bidirectional-binding'><b>    1.  </b></a> be bidirectionally bound to nearest `Object` / `Array` parent
+<br><a href='https://github.com/Refzlund/svelte-object/wiki/valueStore#storeprechange--formatting-the-store-value-on-change'><b>    2.  </b></a> can be formatted when value changed
+<br><a href='https://github.com/Refzlund/svelte-object/wiki/valueStore#storeonvalidate--store-validation'><b>    3.  </b></a> can have validation
 
 
 <br>
@@ -108,6 +109,18 @@ type ValidationEvent = {
 	)
 }
 ```
+
+These are called when the store value updates: <br><br>
+
+`show?: (value: T) => boolean` the error will show as long as this returns `true`<br>
+ex: `(value) => v < min`
+
+`update?: (value: T) => string` the error message will be updated to the returned string<br>
+ex: `(value) => (v.length - min) + ' over character limit'`
+
+#### [Svelte REPL    Here's a simple example]()
+
+
 
 <!-- Footer -->
 
