@@ -65,7 +65,11 @@ $: store.update(), min
 
 
 
-### `store.onValidate` — store validation
+<h3>
+<code>store.onValidate</code> — store validation
+<br><sub><a href=''>Svelte REPL</a></sub>
+</h3>
+
 
 To validate a store, you can use<br>
 ```ts
@@ -116,8 +120,6 @@ ex: `(value) => v < min`
 
 `update?: (value: T) => string` the error message will be updated to the returned string<br>
 ex: `(value) => (v.length - min) + ' over character limit'`
-
-#### [Svelte REPL    Here's a simple example]()
 
 
 
