@@ -99,12 +99,12 @@ type ValidationEvent = {
 	error(
 		errorMessage: string,
 		show?: (value: T) => boolean,
-		update?: (value: T) => string): void
+		update?: (value: T) => string
 	)
 	warning(
 		warningMessage: string,
 		show?: (value: T) => boolean,
-		update?: (value: T) => string): void
+		update?: (value: T) => string
 	)
 }
 ```
