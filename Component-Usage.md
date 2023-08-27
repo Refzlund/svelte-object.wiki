@@ -28,7 +28,7 @@ Your component is pretty simple!
 	<input use:bind={store} />
 </Value>
 ```
-<sup><a href='https://github.com/Refzlund/svelte-object/wiki/Value.svelte'>Value.svelte documentation</a></sup>
+<sup><a href='https://github.com/Refzlund/svelte-object/wiki/Value.svelte'>Value.svelte documentation</a> (recommended read)</sup>
 
 <br>
 
