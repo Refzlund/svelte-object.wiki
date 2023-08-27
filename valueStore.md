@@ -14,8 +14,7 @@ const store = valueStore(initialValue)
 ```
 
 It's a writable store that
-
-<br><a href='https://github.com/Refzlund/svelte-object/wiki/valueStore#bidirectional-binding'><b>    1.  </b></a> be bidirectionally bound to nearest `Object` / `Array` parent
+<br><a href='https://github.com/Refzlund/svelte-object/wiki/valueStore#bidirectional-binding'><b>    1.  </b></a> can be bidirectionally bound to nearest `Object` / `Array` parent
 <br><a href='https://github.com/Refzlund/svelte-object/wiki/valueStore#storeprechange--formatting-the-store-value-on-change'><b>    2.  </b></a> can be formatted when value changed
 <br><a href='https://github.com/Refzlund/svelte-object/wiki/valueStore#storeonvalidate--store-validation'><b>    3.  </b></a> can have validation
 
