@@ -64,8 +64,8 @@ Your component is pretty simple!
 
 [`valueStore`](https://github.com/Refzlund/svelte-object/wiki/valueStore) handles theese goodies:
 
-    [`store.prechange((v) => {...})`](https://github.com/Refzlund/svelte-object/wiki/valueStore#valueprechange--formatting-the-store-value-on-change) for formatting<br>
-    [`store.onValidate((opts) => {...})`]() for validation
+    [`store.prechange((v) => {...})`](https://github.com/Refzlund/svelte-object/wiki/valueStore#storeprechange--formatting-the-store-value-on-change) for formatting<br>
+    [`store.onValidate((opts) => {...})`](https://github.com/Refzlund/svelte-object/wiki/valueStore#storeonvalidate--store-validation) for validation
 
 To show the error/warning, you can access a Writable at
 ```ts
