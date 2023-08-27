@@ -1,11 +1,57 @@
-### `value.prechange` — formatting the store value on change
+<!-- Header -->
+
+<br>
+
+## `valueStore`
+
+
+<!-- Content -->
+
+```ts
+import { valueStore } from 'svelte-object'
+
+const store = valueStore(initialValue)
+```
+
+It's a writable store that
+<br><a href=''><b>    1.  </b></a> can have validation
+<br><a href=''><b>    2.  </b></a> be bidirectionally bound to nearest `Object` / `Array` parent
+<br><a href=''><b>    3.  </b></a> can be formatted when value changed
+
+
+<br>
+
+
+### Bidirectional binding
+
+Bidirectional means when this store updates, the parent store will also be updated, and vice versa.
+
+By using `store.setName(name: string)` the store can be bound to the nearest parent.
+
+`store.setParent(parentId: string)` will instead of using the nearest parent, use a parent with the given `id` attribute.
+
+
+
+<br><br>
+
+
+
+### `store.onValidate` — store validation
+
+
+
+
+<br><br>
+
+
+### `store.prechange` — formatting the store value on change
 
 Its name "pre-change" indicates this is run **before a change**.<br>
 The returned value from this function will therefore be the formatted value.
 
 So we can force the behaviour of our `valueStore`, by running a function.
 
-For instance, if our store can only be a number — we can format it using `store.prechange`:
+For instance, if our store has a `min` value — we can format it using `store.prechange`:
 
 ```ts
 export let min: number | undefined = undefined
@@ -22,3 +68,14 @@ store.prechange = (v) => {
 // If `min` changes, we update the store — which will run the prechange logic
 $: store.update(), min
 ```
+
+
+<!-- Footer -->
+
+<br><br><br>
+
+<h1/>
+
+<div align='center'><a href='https://github.com/Refzlund/svelte-object'><img src='https://github.com/Refzlund/svelte-object/blob/master/logo.png' width=200></img></a></div>
+
+<br><br><br><br><br>
