@@ -91,7 +91,7 @@ To create validation, use
 
 ```ts
 
-store.onValidate((ValidationEvent) => { ... })
+store.onValidate((ValidationEvent) => { ... return error(...) })
 
 type ValidationEvent = {
 	trigger: { blur: boolean, change: boolean }
