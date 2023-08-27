@@ -31,16 +31,6 @@ By using `store.setName(name: string)` the store can be bound to the nearest par
 `store.setParent(parentId: string)` will instead of using the nearest parent, use a parent with the given `id` attribute.
 
 
-
-<br><br>
-
-
-
-### `store.onValidate` — store validation
-
-
-
-
 <br><br>
 
 
@@ -69,6 +59,55 @@ store.prechange = (v) => {
 $: store.update(), min
 ```
 
+
+
+<br><br>
+
+
+
+### `store.onValidate` — store validation
+
+To validate a store, you can use<br>
+```ts
+store.validate()
+
+validate(trigger: 'forced' | 'change' | 'blur' = 'forced', value: T | undefined)
+```
+
+`trigger` will indicate what triggered the validation. `'forced'` will be interpreted as both `'change'` and `'blur'`<br>
+`value` will use the store validation on an arbitrary value which you can pass in.
+
+> **Note**  
+> You can update ALL `valueStore`s in an `Object` or `Array` by ex.
+> ```html
+> <Object let:store>
+>     ...
+>     store.validate()
+> ```
+
+<br>
+
+To create validation, use
+
+```ts
+
+store.onValidate((ValidationEvent) => { ... })
+
+type ValidationEvent = {
+	trigger: { blur: boolean, change: boolean }
+	value: T
+	error(
+		errorMessage: string,
+		show?: (value: T) => boolean,
+		update?: (value: T) => string): void
+	)
+	warning(
+		warningMessage: string,
+		show?: (value: T) => boolean,
+		update?: (value: T) => string): void
+	)
+}
+```
 
 <!-- Footer -->
 
