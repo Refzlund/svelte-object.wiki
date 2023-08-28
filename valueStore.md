@@ -115,7 +115,7 @@ type ValidationEvent = {
 These are called when the store value updates: <br><br>
 
 `show?: (value: T) => boolean` the error will show as long as this returns `true`<br>
-ex: `(value) => v < min`
+ex: `(value) => value < min`
 
 `update?: (value: T) => string` the error message will be updated to the returned string<br>
 ex: `(value) => (value.length - min) + ' over character limit'`
