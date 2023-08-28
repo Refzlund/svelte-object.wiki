@@ -119,7 +119,7 @@ These are called when the store value updates: <br><br>
 ex: `(value) => v < min`
 
 `update?: (value: T) => string` the error message will be updated to the returned string<br>
-ex: `(value) => (v.length - min) + ' over character limit'`
+ex: `(value) => (value.length - min) + ' over character limit'`
 
 
 
