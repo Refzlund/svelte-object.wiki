@@ -75,11 +75,10 @@ To validate a store, you can use<br>
 ```ts
 store.validate()
 
-validate(trigger: 'forced' | 'change' | 'blur' = 'forced', value: T | undefined)
+validate(trigger: 'forced' | 'change' | 'blur' = 'forced')
 ```
 
 `trigger` will indicate what triggered the validation. `'forced'` will be interpreted as both `'change'` and `'blur'`<br>
-`value` will use the store validation on an arbitrary value which you can pass in.
 
 > **Note**  
 > You can update ALL `valueStore`s in an `Object` or `Array` by ex.
