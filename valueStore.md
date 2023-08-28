@@ -121,7 +121,22 @@ ex: `(value) => v < min`
 `update?: (value: T) => string` the error message will be updated to the returned string<br>
 ex: `(value) => (value.length - min) + ' over character limit'`
 
+<br>
 
+#### Accessing the error and warning
+
+The `store.error` and `store.warning` are `Writable<{ message: string, show?: ..., update?: ... }>`
+
+The values of the stores are emitted from `<Value let:error let:warning>`
+
+So you can show them like
+
+```html
+<Value let:error let:warning>
+    {#if error}
+        <span>{error.message}</span>
+...
+```
 
 <!-- Footer -->
 
