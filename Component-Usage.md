@@ -30,6 +30,8 @@ Your component is pretty simple!
 ```
 <sup><a href='https://github.com/Refzlund/svelte-object/wiki/Value.svelte'>Value.svelte documentation</a> (recommended read)</sup>
 
+Jump to [Storeless Component](https://github.com/Refzlund/svelte-object/wiki/Component-Usage#storeless-component)
+
 <br>
 
 #### Typing `$$restProps` 
@@ -78,6 +80,33 @@ To show the error/warning, you can access a Writable at
     ...
 ```
 <sup><a href='https://github.com/Refzlund/svelte-object/wiki/Value.svelte'> Or get it from <code>&lt;Value let:error /&gt;</code> </a></sup>
+
+
+<br>
+
+
+### Storeless Component
+
+If you want to simplify things, that's okay!
+
+You can use `getParentStore` with a combination of `use:bind`:
+
+```html
+<script lang='ts'>
+    import { getParentStore, bind } from 'svelte-object'
+
+    /** Property name */
+    export let name: string | undefined = undefined
+
+    /** Object / Array, id attribute */
+    export let parent: string | undefined = undefined
+
+    $: parentStore = getParentStore(parent)
+</script>
+
+<input use:bind={[parentStore, s => s[name]]}>
+```
+
 
 <!-- Footer -->
 
