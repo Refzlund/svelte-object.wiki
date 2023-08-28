@@ -122,6 +122,14 @@ ex: `(value) => (value.length - min) + ' over character limit'`
 
 <br>
 
+To trigger `store.validate('blur')` you may attach it to an element:
+
+```html
+<input on:blur={() => store.validate('blur')} />
+```
+
+<br>
+
 #### Accessing the error and warning
 
 The `store.error` and `store.warning` are `Writable<{ message: string, show?: ..., update?: ... }>`
