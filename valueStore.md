@@ -90,11 +90,11 @@ validate(trigger: 'forced' | 'change' | 'blur' = 'forced')
 
 <br>
 
-To create validation, use
+To create validation, **set** `store.onValidate` to your validation method:
 
 ```ts
 
-store.onValidate((ValidationEvent) => { ... return error(...) })
+store.onValidate = (ValidationEvent) => { ... return error(...) }
 
 type ValidationEvent = {
 	trigger: { blur: boolean, change: boolean }
