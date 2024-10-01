@@ -1,3 +1,5 @@
+⚠: This documenation is for svelte-object 1. Please hang tight while I get onto svelte-object 2, which is a complete rewrite for Svelte 5. 
+
 <br>
 
 <a href='https://github.com/Refzlund/svelte-object/wiki/Basic-Usage'>
