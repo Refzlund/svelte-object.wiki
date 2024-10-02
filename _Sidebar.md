@@ -1,4 +1,4 @@
-⚠ This documenation is for `svelte-object 1.4.2`. Please hang tight while I get onto `svelte-object 2.0.1`, which is a complete rewrite for Svelte 5. 
+⚠ Documenation for `svelte-object 1.4.2`
 
 <br>
 
