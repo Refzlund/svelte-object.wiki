@@ -14,6 +14,8 @@ This is what allows us to nest Objects, Arrays and Values.
 
 Simply use `bind:value` as you do with your everyday Svelte, and provide a name.
 
+In this example, I have a component `Input` which I imagine most of us will have. However you can also do `<input bind:value={obj.name}>` if that rocks your boat.
+
 ```html
 <script lang='ts'>
     import * as I from 'svelte-object'
